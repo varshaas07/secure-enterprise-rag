@@ -11,3 +11,7 @@ venv/
 # Local data / indexes
 *.pdf
 faiss_index/
+
+# Eval run artifacts (REPORT.md and dashboard.html stay tracked)
+evals/results.jsonl
+evals/runs/
