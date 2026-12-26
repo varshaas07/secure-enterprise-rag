@@ -1,0 +1,13 @@
+# Secrets — never commit real keys
+.streamlit/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data / indexes
+*.pdf
+faiss_index/
