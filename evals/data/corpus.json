@@ -1,0 +1,62 @@
+[
+  {
+    "doc_id": "hr_leave",
+    "department": "hr",
+    "title": "Leave Policy",
+    "text": "Employees receive 24 days of annual leave each year. Employees receive 10 days of sick leave each year. A maximum of 5 unused annual leave days can be carried forward to the next year. Maternity leave is 26 weeks. Paternity leave is 15 days. Leave requests longer than 5 consecutive days need manager approval at least two weeks in advance."
+  },
+  {
+    "doc_id": "hr_remote",
+    "department": "hr",
+    "title": "Hybrid and Remote Work",
+    "text": "The hybrid policy requires 3 days per week in the office. The internet allowance for working from home is 1500 rupees per month. Core collaboration hours are 10 am to 4 pm. Employees may work remotely from abroad for up to 20 days per year. A home office chair reimbursement of 8000 rupees is available once every two years."
+  },
+  {
+    "doc_id": "hr_benefits",
+    "department": "hr",
+    "title": "Employee Benefits",
+    "text": "Health insurance coverage is 5 lakh rupees per employee. Parents can be added to the health insurance policy. The gym reimbursement is 1000 rupees per month. The meal card benefit is 2200 rupees per month. Term life insurance coverage is three times the annual salary."
+  },
+  {
+    "doc_id": "hr_performance",
+    "department": "hr",
+    "title": "Performance Reviews",
+    "text": "Performance reviews happen twice a year, in March and September. A performance improvement plan lasts 60 days. The annual promotion cycle takes effect in April. Performance ratings use a five point scale. Employees set goals within the first month of each review cycle."
+  },
+  {
+    "doc_id": "hr_onboarding",
+    "department": "hr",
+    "title": "Onboarding and Probation",
+    "text": "The probation period is 6 months for new employees. The notice period is 30 days. Every new joiner is assigned an onboarding buddy. The employee ID card is issued within 3 working days. Induction training runs for the first two weeks."
+  },
+  {
+    "doc_id": "fin_reimbursement",
+    "department": "finance",
+    "title": "Travel and Reimbursement",
+    "text": "Travel claims must be submitted within 30 days of the trip. The hotel cap for business travel is 6000 rupees per night. The daily meal allowance during travel is 1500 rupees. Personal vehicle mileage is reimbursed at 12 rupees per kilometre. Reimbursements above 10000 rupees need finance approval."
+  },
+  {
+    "doc_id": "fin_budget",
+    "department": "finance",
+    "title": "Budgets and Approvals",
+    "text": "Vendor payments are processed within 45 days of invoice approval. A purchase order is required for purchases above 50000 rupees. Spending above 10 lakh rupees needs CFO approval. Department budgets are reviewed every quarter. Unused quarterly budget does not roll over automatically."
+  },
+  {
+    "doc_id": "fin_payroll",
+    "department": "finance",
+    "title": "Payroll",
+    "text": "Salary is credited on the last working day of each month. Provident fund contribution is 12 percent of basic salary. Gratuity eligibility begins after 5 years of service. The annual performance bonus is paid in March. Payslips are available on the payroll portal by the 1st of the month."
+  },
+  {
+    "doc_id": "fin_tax",
+    "department": "finance",
+    "title": "Tax and Declarations",
+    "text": "HRA exemption for metro cities is 50 percent of basic salary. The additional NPS tax deduction is 50000 rupees under section 80CCD. Form 16 is issued by 15 June each year. Employees can change their tax regime in April. LTA can be claimed twice in a block of four years."
+  },
+  {
+    "doc_id": "fin_procurement",
+    "department": "finance",
+    "title": "Procurement and Assets",
+    "text": "Laptops are refreshed every 3 years. New software purchases need IT approval before procurement. Vendor onboarding requires KYC documents. Contract renewals need 60 days notice before expiry. Company assets must be returned within 5 working days of the last day."
+  }
+]
